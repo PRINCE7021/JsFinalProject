@@ -18,7 +18,7 @@
 
     <!-- SEARCH BAR -->
     <div class="search-section">
-        <input type="text" id="searchInput" placeholder="🔍  Search for a product..." />
+        <input type="text" id="searchInput" placeholder="🔍  Search for a product..." aria-label="Search for a product" />
     </div>
 
     <!-- FILTERS -->
@@ -61,16 +61,16 @@
             </select>
         </div>
 
-        <div class="filter-box">
-            <label>&nbsp;</label>
-            <button id="resetBtn">↺ Reset</button>
+        <div class="filter-box filter-box--reset">
+            <label aria-hidden="true">&nbsp;</label>
+            <button type="button" id="resetBtn">↺ Reset</button>
         </div>
 
     </div>
 
     <!-- RESULT COUNT -->
     <div class="result-info">
-        Showing <span id="resultCount">0</span> products
+        Showing <span id="resultCount">0</span> <span id="resultUnit">products</span>
     </div>
 
     <!-- PRODUCT GRID -->
